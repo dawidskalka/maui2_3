@@ -1,0 +1,45 @@
+﻿ ﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="maui2_3.MainPage">
+
+    <ScrollView>
+        <StackLayout Padding="30" Spacing="15">
+
+            <Label Text="Rejestracja"
+                   FontSize="26"
+                   TextColor="DarkBlue"
+                   HorizontalOptions="Center" />
+
+            <Entry x:Name="FirstNameEntry"
+                   Placeholder="Imię"
+                   HorizontalOptions="Fill" />
+
+            <Entry x:Name="LastNameEntry"
+                   Placeholder="Nazwisko"
+                   HorizontalOptions="Fill" />
+
+            <Entry x:Name="EmailEntry"
+                   Placeholder="Email"
+                   Keyboard="Email"
+                   HorizontalOptions="Fill" />
+
+            <Entry x:Name="PasswordEntry"
+                   Placeholder="Hasło"
+                   IsPassword="True"
+                   HorizontalOptions="Fill" />
+
+            <Button Text="Zarejestruj się"
+                    BackgroundColor="Green"
+                    TextColor="White"
+                    Clicked="OnRegisterClicked"
+                    HorizontalOptions="Fill" />
+
+            <Label x:Name="MessageLabel"
+                   TextColor="Red"
+                   HorizontalOptions="Fill" />
+
+        </StackLayout>
+    </ScrollView>
+
+</ContentPage>
